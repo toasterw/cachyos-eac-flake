@@ -1,0 +1,54 @@
+name: Update lockfiles
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-locks
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Nix
+        uses: cachix/install-nix-action@v31
+        with:
+          extra_nix_config: |
+            experimental-features = nix-command flakes
+
+      - name: Update cachyos.lock
+        run: python3 scripts/update-lock.py
+
+      - name: Update flake.lock
+        run: nix flake update
+
+      - name: Check for lockfile changes
+        id: diff
+        run: |
+          if git diff --quiet cachyos.lock flake.lock; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Verify flake evaluation
+        if: steps.diff.outputs.changed == 'true'
+        run: nix flake check --no-build
+
+      - name: Commit and push updated lockfiles
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cachyos.lock flake.lock
+          git commit -m "chore: update lockfiles"
+          git push
