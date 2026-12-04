@@ -5,19 +5,19 @@
     "sha256": "aa7af8efed0ac20818a0fc423221507242376abab3249bac41524ddf3b4bc48d"
   },
   "cachyos-settings": {
-    "version": "1:1.4.6-1",
-    "url": "https://mirror.cachyos.org/repo/x86_64/cachyos/cachyos-settings-1:1.4.6-1-any.pkg.tar.zst",
-    "sha256": "43df70862c105d1f6865efc333f3e4e80422f66aa9f525d1e7b47115658cc801"
+    "version": "1:1.4.7-1",
+    "url": "https://mirror.cachyos.org/repo/x86_64/cachyos/cachyos-settings-1:1.4.7-1-any.pkg.tar.zst",
+    "sha256": "2c7932aea0593db952fa6be2ffeb3fcc482565169dac1e02d8ac7bbf1a261dd9"
   },
   "linux-cachyos-eac": {
-    "version": "7.3.5-2",
-    "url": "https://mirror.cachyos.org/repo/x86_64/cachyos/linux-cachyos-eac-7.3.5-2-x86_64.pkg.tar.zst",
-    "sha256": "8b93e82525ec6e6757d6b1d8fb22c61b4709fbb6239aea99117e9df992078bf9"
+    "version": "7.3.7-2",
+    "url": "https://mirror.cachyos.org/repo/x86_64/cachyos/linux-cachyos-eac-7.3.7-2-x86_64.pkg.tar.zst",
+    "sha256": "174b526188eca1b633d09c625685c72e94bb8a7404959092005246c8ad82513f"
   },
   "linux-cachyos-eac-nvidia-open": {
-    "version": "7.3.5-2",
-    "url": "https://mirror.cachyos.org/repo/x86_64/cachyos/linux-cachyos-eac-nvidia-open-7.3.5-2-x86_64.pkg.tar.zst",
-    "sha256": "1e253cdfbd848d04c52e69bbf2079f364088ea8179bf716dc54ffe3ce9d365be"
+    "version": "7.3.7-2",
+    "url": "https://mirror.cachyos.org/repo/x86_64/cachyos/linux-cachyos-eac-nvidia-open-7.3.7-2-x86_64.pkg.tar.zst",
+    "sha256": "2b958f0431faba016faedfb88892cbef396c6cc611804ffbb3799171733adc5b"
   },
   "systemd-boot-cachyos-signed": {
     "version": "262.2_1-1",
@@ -25,8 +25,8 @@
     "sha256": "5553a8bf9a99c9d92414414e9914fb035608aebf009c379af0d367257aadfca6"
   },
   "nvidia": {
-    "version": "620.73.04",
-    "url": "https://us.download.nvidia.com/XFree86/Linux-x86_64/620.73.04/NVIDIA-Linux-x86_64-620.73.04.run",
-    "sha256": "sha256-tfLi1dqENbMlOTBAFbib9+si/grsjNaQW3puip+bjxs="
+    "version": "620.85.02",
+    "url": "https://us.download.nvidia.com/XFree86/Linux-x86_64/620.85.02/NVIDIA-Linux-x86_64-620.85.02.run",
+    "sha256": "sha256-fk2KHmkMo9S5vVZQ0ZRQuGTvlw600Kizp038uEOV5TQ="
   }
 }
