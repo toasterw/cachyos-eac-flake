@@ -5,9 +5,9 @@
     "sha256": "aa7af8efed0ac20818a0fc423221507242376abab3249bac41524ddf3b4bc48d"
   },
   "cachyos-settings": {
-    "version": "1:1.4.8-1",
-    "url": "https://mirror.cachyos.org/repo/x86_64/cachyos/cachyos-settings-1:1.4.8-1-any.pkg.tar.zst",
-    "sha256": "b6aad2c5f42bc801c9a653efffcc613929a710eabd03ca9efbe220719b029e6a"
+    "version": "1:1.4.9-1",
+    "url": "https://mirror.cachyos.org/repo/x86_64/cachyos/cachyos-settings-1:1.4.9-1-any.pkg.tar.zst",
+    "sha256": "7d8f81e9b46e05e4aa111b195fb9994579fa341983d0bfbe1123ab24cc80f02c"
   },
   "linux-cachyos-eac": {
     "version": "7.3.7-3",
