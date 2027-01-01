@@ -20,9 +20,9 @@
     "sha256": "77191a40249fa4d0441076c9fc9aa922f7fc0daba7f2553ccb65c5f2199e494c"
   },
   "systemd-boot-cachyos-signed": {
-    "version": "263_1-1",
-    "url": "https://mirror.cachyos.org/repo/x86_64/cachyos/systemd-boot-cachyos-signed-263_1-1-x86_64.pkg.tar.zst",
-    "sha256": "28187ddefc9741d390fc72e471e2d70f3d26bfa97da6fe644fa2b3af588d64b1"
+    "version": "263_2-1",
+    "url": "https://mirror.cachyos.org/repo/x86_64/cachyos/systemd-boot-cachyos-signed-263_2-1-x86_64.pkg.tar.zst",
+    "sha256": "c1278bd6b205e8b827b5db6f2b15a683c4efc4e1219461e5c7e9644f7d89fe2d"
   },
   "nvidia": {
     "version": "620.85.02",
